@@ -5,6 +5,10 @@ from __future__ import annotations
 from pathlib import Path
 
 from lakehouse_poc.catalog import LINEAGE
+from lakehouse_poc.challenger import evaluate_balanced
+from lakehouse_poc.finops import estimate
+from lakehouse_poc.gates import report as gate_report
+from lakehouse_poc.merge import merge_orders
 from lakehouse_poc.model import evaluate
 from lakehouse_poc.quality import reason_counts, split_events, split_orders
 from lakehouse_poc.spec import gold_daily, silver_events, silver_orders
@@ -35,6 +39,9 @@ def run_study(tracking_dir: Path | None = None) -> dict[str, object]:
         1 for row in silver if bool(row["refund"]) and as_int(row["n"]) >= 181
     )
     metrics = evaluate(tracking_dir=tracking_dir)
+    challenger = evaluate_balanced()
+    merged = merge_orders(silver, silver[:5])
+    gates = gate_report()
     return {
         "dataset_id": DATASET_ID,
         "organization": ORG,
@@ -67,4 +74,8 @@ def run_study(tracking_dir: Path | None = None) -> dict[str, object]:
         "unity_catalog": "not-run",
         "lakeflow_service": "not-run",
         "sql_warehouse": "not-run",
+        "challenger": challenger,
+        "local_merge": merged,
+        "finops": estimate(),
+        "gates": gates,
     }

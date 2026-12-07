@@ -1,0 +1,35 @@
+{
+  "100k": {
+    "notice": "SYNTHETIC_POC_NOT_A_DEPLOYMENT",
+    "engine": "pandas_scale_not_spark_sql",
+    "sql_warehouse": "not-run",
+    "n": 100000,
+    "repeats": 3,
+    "tenant": "SYN-TENANT-PAPERLANE",
+    "partitioned_p50_s": 0.022231100010685623,
+    "unpartitioned_p50_s": 0.013648100022692233,
+    "count_match": true,
+    "pruning_win": false
+  },
+  "1m": {
+    "notice": "SYNTHETIC_POC_NOT_A_DEPLOYMENT",
+    "engine": "pandas_scale_not_spark_sql",
+    "sql_warehouse": "not-run",
+    "n": 1000000,
+    "repeats": 1,
+    "tenant": "SYN-TENANT-PAPERLANE",
+    "partitioned_p50_s": 0.25005489998147823,
+    "unpartitioned_p50_s": 0.17462869998416863,
+    "count_match": true,
+    "pruning_win": false
+  },
+  "challenger": {
+    "variant": "logistic_balanced",
+    "majority_f1": 0.0,
+    "logistic_balanced_f1": 0.5333333333333333,
+    "logistic_balanced_fpr": 0.125,
+    "recommendation": "logistic",
+    "class_weight": "balanced",
+    "note": "Challenger only. Production still uses the frozen unweighted rule."
+  }
+}

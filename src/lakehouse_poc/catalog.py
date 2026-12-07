@@ -5,6 +5,7 @@ from __future__ import annotations
 import secrets
 from dataclasses import dataclass
 
+from lakehouse_poc.mask import project
 from lakehouse_poc.synthetic import OTHER_TENANT, TENANT
 
 LINEAGE = (
@@ -79,4 +80,4 @@ def visible_rows(
     if not allow(principal, "SELECT", securable):
         return "denied", []
     kept = [row for row in rows if str(row.get("tenant_id", "")) == principal.tenant_id]
-    return "ok", kept
+    return "ok", [project(principal.role, row) for row in kept]

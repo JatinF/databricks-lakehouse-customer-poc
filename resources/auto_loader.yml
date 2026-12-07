@@ -1,0 +1,4 @@
+# Auto Loader job. Not started. Requires a Databricks workspace and a landing volume.
+job:
+  name: paperlane-auto-loader
+  status: not-run

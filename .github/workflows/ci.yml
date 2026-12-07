@@ -16,6 +16,7 @@ jobs:
       - run: ruff check src tests scripts pipelines notebooks
       - run: mypy
       - run: python -m pytest
+      - run: python -m lakehouse_poc gates
 
   docker-build:
     runs-on: ubuntu-24.04

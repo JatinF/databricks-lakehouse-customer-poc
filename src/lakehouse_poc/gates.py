@@ -69,6 +69,12 @@ def report(
         "unity_catalog": "not-run",
         "lakeflow_service": "not-run",
         "sql_warehouse": "not-run",
+        "auto_loader": "not-run",
+        "lakeflow_jobs": "not-run",
+        "model_serving": "not-run",
+        "asset_bundles": "not-run",
+        "terraform_apply": "not-run",
+        "delta_merge_service": "not-run",
         "mlflow": mlflow_state,
         "deployment": "NO-GO",
     }

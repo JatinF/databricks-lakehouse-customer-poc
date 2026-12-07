@@ -25,7 +25,14 @@ def main(argv: list[str] | None = None) -> int:
         write_report(out / "dashboard.html", summary)
         print(json.dumps({"recommendation": summary["recommendation"], "wrote": str(out)}))
         return 0
-    print("usage: python -m lakehouse_poc [gates|demo]")
+    if command == "scale":
+        from lakehouse_poc.scale import measure
+
+        profile = args[1] if len(args) > 1 else "100k"
+        n = {"100k": 100_000, "1m": 1_000_000}.get(profile, 100_000)
+        print(json.dumps(measure(n), indent=2))
+        return 0
+    print("usage: python -m lakehouse_poc [gates|demo|scale]")
     return 2
 
 
