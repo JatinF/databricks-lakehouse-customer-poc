@@ -93,6 +93,15 @@ Databricks, Kafka, Unity Catalog, Lakeflow, and the SQL warehouse stay not-run. 
 
 This repository was written in a Grok Build session. See [docs/ai-sdlc.md](docs/ai-sdlc.md).
 
+### To reach GO
+
+Each item is a gate this repository has not passed yet. Tick it only with a recorded run.
+
+- [ ] Run the medallion pipeline in a Databricks workspace with Unity Catalog and Lakeflow.
+- [ ] Ingest from Kafka with Auto Loader instead of local files.
+- [ ] Rerun the partition benchmark on a SQL warehouse and show a pruning win, or drop partitioning.
+- [ ] Find a refund model whose F1 beats the majority baseline by 0.05 at a false-positive rate of 0.20 or lower.
+
 ## License
 
 MIT. Copyright 2026 Jatinder Singh.
