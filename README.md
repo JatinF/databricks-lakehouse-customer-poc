@@ -6,46 +6,7 @@ This is not a Databricks workspace. Unity Catalog, Lakeflow, a SQL warehouse, a 
 
 ![Medallion path](docs/diagrams/medallion.svg)
 
-```mermaid
----
-config:
-  look: handDrawn
-  theme: neutral
----
-flowchart TB
-  orders[Order files]
-  events[Event files]
-  analystNode[Analyst]
-  engineerNode[Engineer]
-
-  subgraph localBand[LOCAL measured]
-    bronze[Bronze]
-    silver[Silver]
-    gold[Gold]
-    dqNode[Quality rules]
-    maskNode[PII mask and tenant RLS]
-    mergeNode[In-process MERGE analog]
-    modelNode[Refund model vs majority]
-  end
-
-  subgraph cloudBand[Databricks workspace not-run]
-    ucNode[Unity Catalog]
-    loaderNode[Auto Loader]
-    flowNode[Lakeflow]
-    warehouseNode[SQL warehouse]
-    serveNode[Model Serving]
-  end
-
-  orders --> bronze
-  events --> bronze
-  bronze --> dqNode --> silver --> gold
-  gold --> maskNode
-  silver --> mergeNode
-  gold --> modelNode
-  analystNode --> maskNode
-  engineerNode --> bronze
-  cloudBand -.->|not-run| bronze
-```
+![Paperlane lakehouse POC: order and event files into bronze, quality rules, silver and gold, then MERGE, PII masking and the refund model, with the Databricks workspace services it would map to.](docs/diagrams/sketch-architecture.svg)
 
 ![What stayed local](docs/diagrams/boundaries.svg)
 
