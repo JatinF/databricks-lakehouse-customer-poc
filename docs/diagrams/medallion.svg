@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img">
+  <title>Paperlane medallion flow from landing to serving</title>
   <rect width="1200" height="760" fill="#f4f7fb"/>
   <rect width="1200" height="72" fill="#101820"/>
   <text x="40" y="46" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="26">Paperlane medallion · synthetic POC</text>

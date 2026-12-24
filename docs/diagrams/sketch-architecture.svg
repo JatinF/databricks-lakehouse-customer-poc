@@ -2,7 +2,6 @@
 <title>Paperlane lakehouse POC: medallion data on one workstation</title>
 <rect x="0" y="0" width="1400" height="984" rx="14" fill="#fffdf8"/>
 <path d="M39.0,99.1 Q699.9,96.7 1360.7,99.7 M38.7,99.0 Q699.6,96.6 1360.5,99.1 M1359.2,97.7 Q1359.5,163.6 1360.3,229.4 M1359.8,99.3 Q1360.0,164.3 1359.0,229.2 M1360.2,225.8 Q699.5,224.7 38.8,225.3 M1360.3,225.2 Q699.4,226.5 38.6,224.2 M39.6,228.0 Q40.7,162.9 39.9,97.8 M40.4,227.3 Q41.5,162.8 40.2,98.3" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="120.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">Inputs</text>
 <polygon points="165.9,139.2 496.9,138.5 494.7,208.1 163.6,207.1" fill="#ffffff"/>
 <path d="M165.4,140.2 Q332.0,141.0 498.5,139.6 M165.1,140.2 Q331.3,143.1 497.6,140.7 M494.0,138.5 Q494.1,174.7 495.3,210.9 M494.5,137.9 Q495.0,173.3 495.4,208.7 M494.7,207.7 Q329.2,207.8 163.7,206.6 M496.5,206.2 Q330.5,204.4 164.4,207.2 M164.5,210.2 Q165.4,173.8 164.7,137.4 M164.2,209.7 Q164.3,172.8 164.4,136.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="330.0" y="173.6" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Order files</text>
@@ -14,7 +13,6 @@
 <text x="1070.0" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Engineer</text>
 <text x="1070.0" y="186.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">loads bronze</text>
 <path d="M40.4,277.8 Q700.1,280.7 1359.8,277.8 M39.8,276.8 Q700.3,273.6 1360.7,276.3 M1360.1,274.2 Q1358.9,339.9 1359.9,405.7 M1359.4,272.7 Q1359.2,338.5 1359.5,404.3 M1360.2,403.1 Q699.1,402.1 38.0,402.1 M1361.9,402.1 Q700.6,402.0 39.2,402.2 M39.9,403.6 Q38.4,340.7 38.9,277.7 M39.9,404.8 Q40.1,340.7 40.1,276.7" fill="none" stroke="#2f9e44" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="297.1" font-size="17" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="600">Medallion (measured)</text>
 <polygon points="58.2,318.3 347.4,317.4 348.0,383.3 59.1,384.3" fill="#fde0cf"/>
 <path d="M56.7,317.0 Q204.5,317.1 352.3,317.1 M56.2,317.0 Q204.1,319.7 352.1,317.1 M350.0,313.8 Q349.0,351.3 349.1,388.7 M348.2,313.5 Q349.0,350.1 348.9,386.8 M349.9,385.1 Q202.2,384.0 54.6,384.7 M348.5,385.1 Q202.4,381.6 56.4,383.6 M59.1,386.6 Q58.2,350.8 57.3,315.0 M57.6,385.2 Q56.8,350.4 57.6,315.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="203.5" y="339.4" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Bronze</text>
@@ -41,7 +39,6 @@
 <path d="M1032.7,356.4 Q1038.3,353.5 1043.9,350.6 M1031.9,356.0 Q1038.1,353.3 1044.3,350.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M1032.1,344.8 Q1038.0,347.6 1044.0,350.4 M1032.7,345.4 Q1038.5,348.1 1044.3,350.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M36.7,453.2 Q699.7,455.2 1362.7,454.1 M36.6,453.8 Q698.9,452.2 1361.2,455.2 M1359.6,452.9 Q1359.8,524.9 1361.0,596.8 M1359.6,452.5 Q1360.8,524.6 1359.8,596.6 M1360.8,595.4 Q699.0,596.5 37.3,597.1 M1360.0,595.3 Q697.8,597.9 35.5,595.7 M40.2,597.8 Q40.1,525.4 40.5,453.0 M40.1,596.7 Q39.1,524.5 39.6,452.2" fill="none" stroke="#1c6dd0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="474.2" font-size="17" text-anchor="start" dominant-baseline="central" fill="#1c6dd0" font-weight="600">Uses of silver and gold</text>
 <polygon points="166.9,492.7 495.0,494.8 496.5,576.9 164.1,577.0" fill="#d6e6fb"/>
 <path d="M164.4,495.0 Q331.0,491.3 497.6,493.2 M163.9,495.1 Q330.3,491.8 496.7,494.4 M495.7,493.5 Q496.7,537.3 496.0,581.2 M494.2,492.7 Q494.3,537.7 495.4,582.7 M497.5,578.1 Q329.2,580.0 160.9,578.6 M498.5,578.3 Q330.0,579.2 161.5,577.2 M164.1,579.6 Q164.4,535.6 165.1,491.6 M164.4,580.8 Q164.1,535.9 163.9,491.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="330.0" y="524.8" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">In-process MERGE</text>
@@ -59,7 +56,6 @@
 <path d="M532.2,665.7 Q699.6,663.6 866.9,665.1 M533.1,665.4 Q699.2,665.5 865.4,665.0 M865.8,665.8 Q865.8,698.4 864.5,731.0 M865.0,665.2 Q865.1,698.2 864.9,731.3 M868.0,728.8 Q700.3,725.9 532.7,727.2 M867.0,728.1 Q699.5,730.1 532.0,728.5 M534.2,729.8 Q534.5,697.2 535.2,664.6 M536.1,729.0 Q535.5,697.4 534.4,665.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="700.0" y="697.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Analyst</text>
 <path d="M36.0,798.7 Q698.6,796.0 1361.2,798.9 M35.6,797.2 Q697.7,798.6 1359.7,799.0 M1360.8,794.2 Q1358.8,857.1 1359.5,920.1 M1359.1,794.5 Q1360.1,856.7 1360.3,918.9 M1360.0,918.2 Q699.8,920.7 39.5,917.3 M1360.2,918.4 Q699.3,919.8 38.5,917.6 M39.0,920.3 Q39.8,858.1 39.8,795.9 M39.1,920.4 Q39.1,858.0 40.4,795.6" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="818.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">Databricks workspace counterparts (need a workspace)</text>
 <polygon points="57.2,839.8 282.0,838.3 282.2,899.7 59.5,902.0" fill="#ffffff"/>
 <path d="M57.0,837.3 Q169.8,837.7 282.5,838.9 M57.2,837.8 Q170.8,836.0 284.4,837.9 M283.1,838.8 Q282.7,870.7 281.9,902.5 M282.8,837.2 Q281.9,869.7 282.3,902.3 M283.9,901.0 Q169.6,897.7 55.4,899.2 M284.3,900.0 Q169.7,901.1 55.1,900.9 M58.7,902.9 Q58.5,868.9 58.6,834.9 M58.8,904.3 Q57.9,869.6 57.3,834.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" opacity="1.0"/>
 <text x="170.4" y="869.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Unity Catalog</text>
@@ -81,9 +77,9 @@
 <path d="M586.5,214.5 Q452.4,263.6 317.4,309.8 M585.8,214.5 Q451.4,262.4 316.8,309.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M325.9,300.6 Q321.5,305.5 317.0,310.3 M326.2,301.3 Q321.7,305.8 317.2,310.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M329.7,311.4 Q323.4,310.9 317.1,310.4 M330.3,311.5 Q323.6,311.0 316.9,310.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M898.4,208.3 Q626.7,262.8 355.3,319.1 M898.6,208.1 Q627.1,262.7 356.0,319.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M366.1,311.6 Q361.0,315.7 355.9,319.8 M366.7,311.4 Q361.2,315.6 355.7,319.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M368.3,322.8 Q362.0,321.3 355.6,319.8 M368.9,322.8 Q362.4,321.1 355.9,319.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M923.4,213.7 Q626.7,260.8 330.3,309.7 M923.6,213.5 Q627.1,260.7 331.0,310.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M341.4,302.7 Q336.1,306.6 330.9,310.4 M342.0,302.5 Q336.4,306.4 330.7,310.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M343.1,313.9 Q336.9,312.1 330.6,310.4 M343.7,313.9 Q337.3,312.0 330.9,310.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M748.9,390.7 Q610.6,439.7 471.7,486.6 M748.1,391.8 Q609.2,438.1 471.2,487.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M480.1,478.0 Q475.6,482.7 471.2,487.5 M480.5,477.9 Q475.7,482.4 471.0,486.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M484.2,489.0 Q477.5,488.0 470.9,487.2 M484.1,488.4 Q477.6,488.0 471.1,487.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
@@ -99,4 +95,8 @@
 <text x="40.0" y="948.0" font-size="14" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">Spark SQL 3.5.6 on 40,000 rows: partitioned p50 0.44 s vs unpartitioned 0.40 s, so no pruning win at this size.</text>
 <text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">Paperlane lakehouse POC: medallion data on one workstation</text>
 <text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">SYN-ORG-PAPERLANE · SYNTHETIC_POC_NOT_A_DEPLOYMENT. Dataset paperlane-v1-fixed-18. Deployment decision NO-GO.</text>
+<text x="54.0" y="120.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Inputs</text>
+<text x="1155.6" y="297.1" font-size="17" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Medallion (measured)</text>
+<text x="54.0" y="474.2" font-size="17" text-anchor="start" dominant-baseline="central" fill="#1c6dd0" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Uses of silver and gold</text>
+<text x="54.0" y="818.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Databricks workspace counterparts (need a workspace)</text>
 </svg>

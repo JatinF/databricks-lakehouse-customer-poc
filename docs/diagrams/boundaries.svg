@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img">
+  <title>What ran in the reference and what was not started</title>
   <rect width="1200" height="680" fill="#f4f7fb"/>
   <rect width="1200" height="72" fill="#101820"/>
   <text x="40" y="46" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="26">What ran · and what stayed shut</text>
