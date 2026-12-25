@@ -4,7 +4,7 @@ import mlflow
 from mlflow.tracking import MlflowClient
 
 from lakehouse_poc.decision import F1_MARGIN, FPR_CAP, MODEL_C, THRESHOLD, choose
-from lakehouse_poc.model import evaluate
+from lakehouse_poc.model import evaluate, tracking_uri
 from lakehouse_poc.spec import FEATURES
 
 
@@ -24,9 +24,9 @@ def test_recommendation_uses_the_frozen_rule(tmp_path: Path) -> None:
         float(metrics["majority_f1"]),
         float(metrics["logistic_fpr"]),
     )
-    tracking_uri = tmp_path.resolve().as_uri()
-    mlflow.set_tracking_uri(tracking_uri)
-    client = MlflowClient(tracking_uri=tracking_uri)
+    uri = tracking_uri(tmp_path)
+    mlflow.set_tracking_uri(uri)
+    client = MlflowClient(tracking_uri=uri)
     experiment = client.get_experiment_by_name("paperlane-refund")
     assert experiment is not None
     runs = client.search_runs([experiment.experiment_id])

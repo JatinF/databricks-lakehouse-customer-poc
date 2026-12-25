@@ -11,5 +11,5 @@
 - scikit-learn 1.5.2 prints `OptimizeWarning: Unknown solver options: iprint` during the fit. The fit still returns coefficients. The estimator and the SciPy pin were not changed after the score.
 - On this Windows host, `SparkSession.createDataFrame` crashes the Python worker. The job writes JSON lines and Spark reads that file in the JVM. `winutils.exe` and `hadoop.dll` from a Hadoop 3.3.5 Windows build must sit in `.hadoop/bin`. They are not committed. Ubuntu runners do not need those binaries.
 - `resources/unity_catalog.sql` names privileges by role. The local enforcer also refuses a principal whose tenant is not Paperlane, so Prue is denied even though her role is analyst. That SQL file was not applied.
-- MLflow writes a local file store. On Windows the tracking URI is a `file:` URI. The model registry was not used.
+- MLflow writes a local SQLite file, `mlruns/mlflow.db`. The model registry was not used.
 - Deployment decision: NO-GO.

@@ -45,7 +45,7 @@
     <rect x="924" y="104" width="230" height="128" rx="8" fill="#ffffff" stroke="#e1e8ef"/>
     <text x="940" y="136" fill="#1e3a5f" font-size="16">Serve</text>
     <text x="940" y="162" fill="#102033" font-size="14">Spark SQL text</text>
-    <text x="940" y="184" fill="#102033" font-size="14">MLflow file store</text>
+    <text x="940" y="184" fill="#102033" font-size="14">MLflow SQLite store</text>
     <text x="940" y="206" fill="#5c6b7a" font-size="13">Analyst grant</text>
 
     <rect x="36" y="280" width="360" height="150" rx="8" fill="#ffffff" stroke="#e1e8ef"/>

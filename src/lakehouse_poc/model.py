@@ -73,6 +73,11 @@ def evaluate(
     }
 
 
+def tracking_uri(tracking_dir: Path) -> str:
+    """MLflow 3 no longer develops the folder store, so runs go to one SQLite file."""
+    return f"sqlite:///{(tracking_dir / 'mlflow.db').resolve().as_posix()}"
+
+
 def _log(
     tracking_dir: Path,
     baseline_f1: float,
@@ -81,7 +86,7 @@ def _log(
     recommendation: str,
 ) -> None:
     tracking_dir.mkdir(parents=True, exist_ok=True)
-    mlflow.set_tracking_uri(tracking_dir.resolve().as_uri())
+    mlflow.set_tracking_uri(tracking_uri(tracking_dir))
     mlflow.set_experiment("paperlane-refund")
     with mlflow.start_run(run_name="majority"):
         mlflow.log_metric("refund_f1", baseline_f1)

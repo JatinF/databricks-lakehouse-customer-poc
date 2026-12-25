@@ -40,7 +40,7 @@ Partitioned p50 is 0.4407844999950612 seconds. Unpartitioned p50 is 0.3970248999
 
 ## 11:30 Model
 
-Two MLflow runs, `majority` and `logistic`, in a local file store. Both refund F1 scores are 0.0. The logistic false-positive rate is 0.0 because every holdout prediction is the negative class. The frozen rule returns `majority`. Say that the threshold stayed at 0.5.
+Two MLflow runs, `majority` and `logistic`, in a local SQLite store. Both refund F1 scores are 0.0. The logistic false-positive rate is 0.0 because every holdout prediction is the negative class. The frozen rule returns `majority`. Say that the threshold stayed at 0.5.
 
 ## 13:00 Close
 

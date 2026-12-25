@@ -12,7 +12,7 @@
     <text x="64" y="268" fill="#102033" font-size="16">Pure silver and gold</text>
     <text x="64" y="304" fill="#102033" font-size="16">Local grant enforcer</text>
     <text x="64" y="340" fill="#102033" font-size="16">Logistic regression and majority baseline</text>
-    <text x="64" y="376" fill="#102033" font-size="16">MLflow file store</text>
+    <text x="64" y="376" fill="#102033" font-size="16">MLflow SQLite store</text>
     <text x="64" y="412" fill="#102033" font-size="16">PySpark Delta MERGE when Java is present</text>
     <text x="64" y="448" fill="#102033" font-size="16">Structured Streaming availableNow</text>
     <text x="64" y="484" fill="#102033" font-size="16">Spark SQL text for the day query</text>
